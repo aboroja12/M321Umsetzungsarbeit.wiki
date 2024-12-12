@@ -17,6 +17,7 @@ In diesem Projekt wird eine moderne Shop-Anwendung entwickelt, die auf einer Mic
 
 **Systemarichtektur:**
 
+![image](https://github.com/user-attachments/assets/4fe8257b-ea56-4f8c-8214-a18953eb1e2e)
 
 
 
