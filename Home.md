@@ -28,9 +28,9 @@ In diesem Projekt wird eine moderne Shop-Anwendung entwickelt, die auf einer Mic
 
 **Single Page Application (SPA):** Entwickelt mit React, um eine dynamische und benutzerfreundliche Oberfläche zu bieten.
 
-**Responsive Design:** Optimiert für verschiedene Endgeräte, einschließlich Desktop, Tablet und Smartphone.
+**Responsive Design:** Optimiert für verschiedene Endgeräte, einschliesslich Desktop, Tablet und Smartphone.
 
-**API-Kommunikation:** Der Austausch von Daten erfolgt ausschließlich über das API Gateway.
+**API-Kommunikation:** Der Austausch von Daten erfolgt ausschliesslich über das API Gateway.
 
 
 ***
