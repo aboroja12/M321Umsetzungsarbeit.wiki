@@ -1,21 +1,21 @@
-**Entwicklung von Microservices für die Shop-Anwendung**
+# Entwicklung von Microservices für die Shop-Anwendung
 
 
 ***
 
-**Team: Andrej Gentian**
+**Team:** Andrej, Gentian
 
 
 ***
 
-**Übersicht:** 
+## Übersicht:
 
 In diesem Projekt wird eine moderne Shop-Anwendung entwickelt, die auf einer Microservices-Architektur basiert. Ziel ist es, grundlegende Funktionen für den Online-Einkauf bereitzustellen und dabei zentrale Microservices-Patterns sowie bewährte Praktiken anschaulich umzusetzen.
 
 
 ***
 
-**Systemarichtektur:**
+## Systemarichtektur:
 
 ![image](https://github.com/user-attachments/assets/4fe8257b-ea56-4f8c-8214-a18953eb1e2e)
 
@@ -23,9 +23,9 @@ In diesem Projekt wird eine moderne Shop-Anwendung entwickelt, die auf einer Mic
 
 ***
 
-**Architektur und Komponenten der Shop-Anwendung**
+## Architektur und Komponenten der Shop-Anwendung
 
-**Frontend:**
+### Frontend
 
 **Single Page Application (SPA):** Entwickelt mit React, um eine dynamische und benutzerfreundliche Oberfläche zu bieten.
 
@@ -33,10 +33,7 @@ In diesem Projekt wird eine moderne Shop-Anwendung entwickelt, die auf einer Mic
 
 **API-Kommunikation:** Der Austausch von Daten erfolgt ausschliesslich über das API Gateway.
 
-
-***
-
-Backend Services
+### Backend Services
 
 **API Gateway**
 
@@ -68,7 +65,7 @@ Order Service: Bearbeitung von Bestellungen, Verwaltung des Bestellstatus und Be
 
 ***
 
-**Infrastruktur**
+## Infrastruktur
 
 **Datenbank**
 
@@ -85,7 +82,7 @@ Nutzung von Event Sourcing zur Nachverfolgbarkeit wichtiger Geschäftsprozesse.
 
 ***
 
-**Technologie Stack**
+## Technologie Stack
 
 **Frontend**
 
