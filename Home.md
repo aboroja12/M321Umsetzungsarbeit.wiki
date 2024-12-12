@@ -1,5 +1,68 @@
-Entwicklung von Microservices für die Shop-Anwendung
+**Entwicklung von Microservices für die Shop-Anwendung**
 
 
 ***
 
+**Team: Andrej Gentian**
+
+
+***
+
+**Übersicht:** 
+
+In diesem Projekt wird eine moderne Shop-Anwendung entwickelt, die auf einer Microservices-Architektur basiert. Ziel ist es, grundlegende Funktionen für den Online-Einkauf bereitzustellen und dabei zentrale Microservices-Patterns sowie bewährte Praktiken anschaulich umzusetzen.
+
+
+***
+
+**Systemarichtektur:**
+
+
+
+
+***
+
+**Architektur und Komponenten der Shop-Anwendung**
+
+**Frontend:**
+
+**Single Page Application (SPA):** Entwickelt mit React, um eine dynamische und benutzerfreundliche Oberfläche zu bieten.* 
+Responsive Design: Optimiert für verschiedene Endgeräte, einschließlich Desktop, Tablet und Smartphone.
+API-Kommunikation: Der Austausch von Daten erfolgt ausschließlich über das API Gateway.
+Backend Services
+
+**API Gateway**
+
+Zentraler Einstiegspunkt für alle Anfragen der Clients.
+Weiterleitung der Anfragen an die entsprechenden Microservices.
+Unterstützung von Circuit Breaker Patterns zur Erhöhung der Systemstabilität.
+Load Balancing und Transformation von Anfragen und Antworten.
+Service Discovery (Eureka)
+
+Automatische Registrierung von Microservices.
+Überwachung der Verfügbarkeit der Services (Health Checking).
+Unterstützung von dynamischem Load Balancing und Service Discovery.
+Auth Service
+
+Verwaltung der Benutzerauthentifizierung.
+Generierung und Validierung von JWT-Tokens.
+Rollenbasierte Zugriffskontrolle.
+Integration mit dem API Gateway zur Authorisierung von Anfragen.
+Core Services
+
+User Service: Verwaltung von Benutzerkonten, Profilen und Adressen.
+Product Service: Management des Produktkatalogs, Produktsuche, Kategorienverwaltung und Preismanagement.
+Cart Service: Verwaltung des Warenkorbs, temporäre Datenspeicherung und Berechnung von Preisen.
+Order Service: Bearbeitung von Bestellungen, Verwaltung des Bestellstatus und Bereitstellung einer Bestellhistorie.
+Infrastruktur
+
+Datenbank
+
+Eine zentrale MySQL-Datenbank dient als Datenspeicher für alle Services.
+Separate Schemas für jeden Service gewährleisten eine logische Trennung.
+Konsistente Datenhaltung über die gesamte Plattform.
+Message Bus
+
+Verwendung von Apache Kafka zur Unterstützung einer Event-Driven Architecture.
+Ermöglicht asynchrone Kommunikation zwischen den Microservices.
+Nutzung von Event Sourcing zur Nachverfolgbarkeit wichtiger Geschäftsprozesse.
