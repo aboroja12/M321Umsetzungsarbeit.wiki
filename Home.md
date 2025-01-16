@@ -105,5 +105,41 @@ Git für Versionskontrolle GitLab für CI/CD Wöchentliche Iterationen Regelmä�
 
 ***
 
+## Entities
+
+Folgende Entities haben wir für unsere Applikation definiert:
+
+- **User**:
+  - id
+  - username
+  - password
+  - role
+- **Product**:
+  - id
+  - name
+  - description
+  - price
+  - stock
+- **Order**:
+  - id
+  - user_id
+  - product_id
+  - quantity
+  - total_price
+  - order_date
+- **CartItem**:
+  - id
+  - product_id
+  - quantity
+- **Order**
+  - id
+  - user_id
+  - product_id
+  - quantity
+  - total_price
+  - order_date
+
+***
+
 ## Fazit
 Wir haben erfolgreich eine Microservice-Architektur entwickelt, bei der alles reibungslos funktioniert hat. Die Zusammenarbeit war effizient und harmonisch, wodurch wir die einzelnen Dienste erfolgreich implementieren konnten. Bei auftretenden Fragen haben wir uns gegenseitig unterstützt und rasch Lösungen gefunden. Das Projekt war gut überschaubar, und wir haben die Anforderungen systematisch und Schritt für Schritt umgesetzt. Insgesamt sind wir mit dem Ergebnis sehr zufrieden und wir denken, dass wir das Projekt erfolgreich umgesetzt haben.
